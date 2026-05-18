@@ -1,0 +1,273 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* Header */
+header {
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.first {
+    display: flex;
+    gap: 10px;
+
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    /* background-color: #86bc25; */
+}
+
+.logo span {
+    color: #86bc25;
+}
+
+nav ul {
+    display: flex;
+    /* align-items: center; */
+    margin-top: 5px;
+    list-style: none;
+    gap: 25px;
+    background-color: black;
+}
+
+nav ul li {
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.right span {
+    margin-left: 20px;
+    font-size: 14px;
+    /* background-color: #86bc25; */
+}
+.right a{
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Hero Section */
+.hero {
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+}
+
+.hero-image {
+    /* width: 900px; */
+    height: 250px;
+
+}
+
+/* Content Section */
+.content {
+    width: 650px;
+    padding: 40px;
+    margin: auto;
+}
+
+.content h1 {
+    font-size: 32px;
+    margin-top: 50px;
+    /* letter-spacing: 1px; */
+    color: rgb(79, 80, 80);
+}
+
+.content h3 {
+    font-size: 20px;
+    margin-top: 20px;
+    margin-left: 20px;
+    font-weight: bold;
+
+}
+
+.content p {
+    margin-top: 25px;
+    color: rgb(84, 83, 83);
+    line-height: 1.8;
+}
+
+/* jopsearch */
+.container {
+    max-width: 100%;
+    margin: 50px auto;
+    /* padding: 20px; */
+}
+
+h1 {
+    font-size: 28px;
+    /* margin-bottom: 10px; */
+    padding: 20px;
+}
+
+p {
+    color: #555;
+    margin-top: 30px;
+    line-height: 1.8;
+    padding: 20px;
+}
+
+.search-box {
+
+    height: 200px;
+    background: #f6f2f2;
+    padding: 30px 20px;
+    /* border-radius: 10px; */
+    margin-top: 25px;
+
+}
+
+select {
+    width: 90%;
+    padding: 14px;
+    margin-top: 40px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    background: #fff;
+    outline: none;
+}
+
+.feedback-box {
+    width: 50%;
+    background: #f0f0f0;
+    padding: 25px;
+    margin: auto;
+    border-radius: 12px;
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.feedback-text {
+    font-size: 16px;
+    color: #333;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+
+}
+
+.but {
+    padding: 10px 25px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    color: white;
+    background-color: #1f7a8c;
+
+}
+
+.but:hover {
+    background-color: #155e69;
+}
+
+/* footer  */
+.footer {
+    width: 100%;
+    padding: 60px 80px;
+    background-color: black;
+    color: white;
+}
+
+.footer h1 {
+    font-size: 36px;
+    color: white;
+    margin-bottom: 80px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 60px;
+    color: rgb(220, 213, 213);
+}
+
+.column h2 {
+    margin-bottom: 30px;
+    color: rgb(185, 179, 179);
+}
+
+.column h2:hover {
+    color: green;
+    text-decoration: underline;
+}
+
+.column h4 {
+    color: rgb(185, 179, 179);
+    margin-bottom: 20px;
+}
+
+.column h4:hover {
+    color: green;
+    text-decoration: underline;
+}
+
+
+/* footer bottom */
+
+.footer-bottom {
+    width: 100%;
+    background-color: #f2f2f2;
+    padding: 30px 60px;
+    font-size: 14px;
+    color: #2b2929;
+}
+
+.footer-links {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+    color: green;
+}
+
+.footer-text {
+    line-height: 1.6;
+    color: #555;
+    width: 100%;
+}
+
+.footer-text a {
+    color: #0076a8;
+    text-decoration: none;
+}
+
+.footer-text a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    margin-top: 15px;
+    color: #555;
+}
